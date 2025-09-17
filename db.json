@@ -1,0 +1,76 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "The title of the first article",
+      "description": "Artificial intelligence dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article1.webp",
+      "readingTime": "7",
+      "category": "Artificial intelligence",
+      "author": "muhammad roshani"
+    },
+    {
+      "id": 2,
+      "title": "The title of the second article",
+      "description": "User interface dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article2.webp",
+      "readingTime": 10,
+      "category": "User interface",
+      "author": "reza momeni"
+    },
+    {
+      "id": 3,
+      "title": "The title of the third article",
+      "description": "Web design dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article3.webp",
+      "readingTime": 8,
+      "category": "Web design",
+      "author": "elnaz rahmati"
+    },
+    {
+      "id": 4,
+      "title": "The title of the fourth article",
+      "description": "Wordpress dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article4.webp",
+      "readingTime": 12,
+      "category": "Wordpress",
+      "author": "mobina yari"
+    },
+    {
+      "id": 5,
+      "title": "The title of the fifth article",
+      "description": "Responsive design dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article5.webp",
+      "readingTime": 14,
+      "category": "Responsive design",
+      "author": "muhammad rahmani"
+    },
+    {
+      "id": 6,
+      "title": "The title of the sixth article",
+      "description": "JS programming dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article6.webp",
+      "readingTime": 15,
+      "category": "JS programming",
+      "author": "arezo babaie"
+    },
+    {
+      "id": 7,
+      "title": "The title of the seventh article",
+      "description": "BlockChain dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article7.webp",
+      "readingTime": 20,
+      "category": "BlockChain",
+      "author": "fatemeh torani"
+    },
+    {
+      "id": 8,
+      "title": "The title of the eighth article",
+      "description": "C# programming dolor sit amet consectetur adipisicing elit. Molestias cum alias voluptate iste veritatis praesentium quia, suscipit dolorem",
+      "image": "https://dl.next1code.ir/images/react/article8.webp",
+      "readingTime": 18,
+      "category": "C# programming",
+      "author": "farhad akbari"
+    }
+  ]
+}

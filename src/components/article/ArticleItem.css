@@ -1,0 +1,32 @@
+.card{
+    border: none !important;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    transition: 0.5s;
+}
+
+.card:hover{
+    scale: 1.05;
+}
+
+.card-text{
+    text-align: justify;
+    color: #5d5c5c;
+}
+
+.read-more-icon{
+    margin-left: 5px;
+}
+
+.read-more:hover{
+    cursor: pointer;
+    color: #fd3a88;
+}
+
+.card-footer{
+    color: #666 !important;
+}
+
+.card a{
+    text-decoration: none;
+    color: #2a2a2a;
+}
