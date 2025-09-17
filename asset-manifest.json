@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/API-project/static/css/main.730e75a8.css",
+    "main.js": "/API-project/static/js/main.b707d458.js",
+    "static/media/404-error.jpg": "/API-project/static/media/404-error.3f20e68cdbbe4b732665.jpg",
+    "static/media/Vidaloka-Regular.ttf": "/API-project/static/media/Vidaloka-Regular.dda5365843048f9800b1.ttf",
+    "static/media/Codeacademy.png": "/API-project/static/media/Codeacademy.e7332de420d008a79f4c.png",
+    "index.html": "/API-project/index.html",
+    "main.730e75a8.css.map": "/API-project/static/css/main.730e75a8.css.map",
+    "main.b707d458.js.map": "/API-project/static/js/main.b707d458.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.730e75a8.css",
+    "static/js/main.b707d458.js"
+  ]
+}
